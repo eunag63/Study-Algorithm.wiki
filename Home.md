@@ -1,11 +1,12 @@
 # ✨ algorithm
+
+
+# ⚙ data structure
 ## 스택
 1. 초기화
 `stack = []`
 2. Push
 `stack.append()`
-
-# ⚙ data structure
 ## Array / List
 * Array
   * 여러 데이터를 하나의 이름으로 그룹핑해서 관리 하기 위한 자료구조
