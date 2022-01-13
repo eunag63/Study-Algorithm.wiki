@@ -7,6 +7,13 @@
 `stack = []`
 2. Push
 `stack.append()`
+3. pop
+`stack.pop()`
+
+## 큐
+1. pop
+`queue.pop(0)`
+
 ## Array / List
 * Array
   * 여러 데이터를 하나의 이름으로 그룹핑해서 관리 하기 위한 자료구조
