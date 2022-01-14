@@ -35,3 +35,6 @@
 ## map 함수
 * e두개의 변수를 받을 때 map 함수를 이용할 수 있음
 * `n, k = map(int, input().split())`
+
+## 배열
+* `n = [i for i in range(1, n+1)]`
