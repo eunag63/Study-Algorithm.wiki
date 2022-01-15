@@ -14,6 +14,12 @@
 1. pop
 `queue.pop(0)`
 
+## 덱
+* 앞, 뒤 모두 넣을 수 있으며 뺄 수 있는 자료구조 = 양방향
+* python에선 이미 `collections`라는 모듈에 `depue`라는 클래스로 구현 되어져 있음
+1. insert
+`d.insert(5,10)`
+
 ## Array / List
 * Array
   * 여러 데이터를 하나의 이름으로 그룹핑해서 관리 하기 위한 자료구조
