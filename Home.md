@@ -19,6 +19,7 @@
 * python에선 이미 `collections`라는 모듈에 `depue`라는 클래스로 구현 되어져 있음
 1. insert
 `d.insert(5,10)`
+2. popleft(), appendleft - 앞에 삽입
 
 ## Array / List
 * Array
